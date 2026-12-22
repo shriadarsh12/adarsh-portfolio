@@ -314,6 +314,36 @@ body {
   margin-bottom: 5px;
 }
 
+
+/* ================= PROJECT LINKS ================= */
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.project-links a {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid #38bdf8;
+  border-radius: 6px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.project-links a:hover {
+  background: #38bdf8;
+  color: #0f172a;
+  transform: translateY(-3px);
+}
+
+
+
 /* ================= EXPERIENCE ================= */
 
 .timeline {

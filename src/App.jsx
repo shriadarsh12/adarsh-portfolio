@@ -282,7 +282,48 @@ function App() {
     </div>
 
   </div>
-</section>
+
+
+
+    {/* Project 4 */}
+    <div className="project-card">
+      <h3>Recipe Finder</h3>
+
+      <p>
+        A responsive recipe discovery application that allows
+        users to search and explore recipes from different
+        cuisines, including Indian recipes.
+      </p>
+
+      <p className="tech">
+        React.js • JavaScript • Vite • REST API
+      </p>
+
+      <h4>Key Features</h4>
+
+      <ul className="project-features">
+        <li>Search recipes by name</li>
+        <li>Integrated TheMealDB API</li>
+        <li>Custom Indian recipe API</li>
+        <li>Recipe categories and details</li>
+        <li>Favourite recipes functionality</li>
+        <li>Surprise Me feature</li>
+        <li>Responsive user interface</li>
+      </ul>
+
+      <div className="project-links">
+        <a
+          href="https://github.com/shriadarsh12/recipe-finder"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View on GitHub
+        </a>
+      </div>
+    </div>
+    </section>
+
+
       {/* ================= EXPERIENCE ================= */}
       <section id="experience" className="section">
         <h2 className="section-title">Experience</h2>
@@ -421,10 +462,6 @@ function App() {
 
             <p>
               I.K. Gujral Punjab Technical University
-            </p>
-
-            <p>
-              CGPA: 6.76
             </p>
 
           </div>
