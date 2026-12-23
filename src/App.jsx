@@ -158,6 +158,9 @@ function App() {
               <span>CSS</span>
               <span>JavaScript</span>
               <span>React.js</span>
+              <span>Gatsby</span>
+              <span>GraphQL</span>
+              <span>MDX</span>
             </div>
           </div>
 
